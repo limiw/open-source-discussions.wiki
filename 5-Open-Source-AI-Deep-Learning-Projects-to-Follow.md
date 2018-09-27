@@ -1,4 +1,4 @@
-**Overview **
+**Overview**
 
 
 This article overviews five open source A.I. and deep learning projects that developers should keep an eye on and look to experiment with. As more companies invest in A.I., more jobs will be created in this field, many of which will be in development roles. In fact, despite frequent concerns citing A.I. as having the potential to wipe out human labor, [Gartner](https://www.gartner.com/newsroom/id/3837763) says that A.I. will create more jobs than it eliminates. 
