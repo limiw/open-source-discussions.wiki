@@ -1,3 +1,6 @@
+# Open Source Discussions
+## By Limor Wainstein
+
 Welcome to the open-source-discussions wiki! Below are some of my ramblings on open source solutions, DevOps and DevSecOps, cybersecurity and more!
 
 [5 Open Source AI Deep Learning Projects to Follow](https://github.com/limiw/open-source-discussions/wiki/5-Open-Source-AI-Deep-Learning-Projects-to-Follow)
