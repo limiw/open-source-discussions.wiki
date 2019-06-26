@@ -27,5 +27,7 @@ Welcome to the open-source-discussions wiki! Below are some of my ramblings on o
 
 [What is SecOps and How it Can Benefit You](https://github.com/limiw/open-source-discussions/wiki/What-is-SecOps-and-How-it-Can-Benefit-You)
 
+[Optimizing Cloud Pricing: AWS vs. Azure](https://github.com/limiw/open-source-discussions/wiki/Optimizing-Cloud-Pricing:-AWS-vs-Azure)
+
 
 
