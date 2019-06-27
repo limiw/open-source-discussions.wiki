@@ -31,5 +31,6 @@ Welcome to the open-source-discussions wiki! Below are some of my ramblings on o
 
 [Optimizing Cloud Pricing: AWS vs. Azure](https://github.com/limiw/open-source-discussions/wiki/Optimizing-Cloud-Pricing:-AWS-vs-Azure)
 
+[5 Ways to Secure Open Source for DevOps](https://github.com/limiw/open-source-discussions/wiki/5-Ways-To-Secure-Open-Source-for-DevOps)
 
 
