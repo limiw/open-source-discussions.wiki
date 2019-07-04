@@ -2,7 +2,7 @@
 
 When you think about a cyber attack, you picture an attacker entering a network straight through a computer, right?  Wrong. Nowadays, attackers are entering the networks through connected portable devices such as phones, laptops, and tablets. The number of connected devices to any given network is ever increasing, widening the attack surface. 
 
-Moreover, many attacks are bypassing traditional antiviruses, requiring solutions that proactively search for indicators of compromise across endpoints. In this article, we will define what is Endpoint Detection and Response (EDR), and give you 4 reasons you should install an EDR security solution today. 
+Moreover, many attacks are bypassing traditional antiviruses, requiring solutions that proactively search for indicators of compromise across endpoints. In this article, we will define what is Endpoint Detection and Response (EDR), and give you 4 reasons you should install an [EDR security](https://www.cynet.com/platform/threat-protection/edr-endpoint-detection-and-response/) solution today. 
 ## What Is Endpoint Detection and Response?
 A set of software solutions and cybersecurity technologies that detects and remove malicious activity such as malware on a network’s endpoints. 
 
