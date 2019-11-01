@@ -1,4 +1,4 @@
-  #  5 Tips for Optimizing Website Images
+
 ![](https://cdn.pixabay.com/photo/2016/08/26/18/19/responsive-1622825_960_720.png)
 
 Website users expect consistently fast site loading and performance. For websites and web interfaces to be effective, they must load quickly and smoothly. If sites are slow or unreliable, users will choose other options.
