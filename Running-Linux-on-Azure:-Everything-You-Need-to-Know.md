@@ -1,5 +1,3 @@
-# Running Linux on Azure: Everything You Need to Know
-
 ![](https://lh6.googleusercontent.com/dgzINK4Z5WPASgu4Uht0sLuF6Hbw9pYfOkjCzwQkn0YLsy7qmNRV1s6XXVEaKWsueNg79HsYuFjeWlpQosG2L0TX2F8cIZy65QaUX_hpAD1uL18vfakgSZZXOOklRgfdxB4TG_o-)
 
 Azure Virtual Machines (VMs) enable you to run Linux on Azure resources. You can use Azure VMs for a wide range of applications, including development and testing, cloud deployments. You can also leverage Azure VMs for extending your on-premise datacenter, when you need to quickly scale on-prem resources. However, before you start running Linux on Azure, there are certain aspects you should consider, such as migration and VM limitations.
