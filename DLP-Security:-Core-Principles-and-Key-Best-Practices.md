@@ -19,7 +19,7 @@ Any organization that collects, stores, or uses [healthcare data](https://cloudi
 
 **Intellectual property (IP) protection**
 
-Most organizations create and store IP, including proprietary software, business analyses, and trade secrets. If stolen, bad actors can use this information to undermine business operations, launch attacks on the organization and its customers, or benefit from insider knowledge. DLP solutions can help organizations classify and protect this information to ensure its confidentiality. 
+Most organizations create and store IP, including proprietary software, [business intelligence](https://technologyadvice.com/business-intelligence/), and trade secrets. If stolen, bad actors can use this information to undermine business operations, launch attacks on the organization and its customers, or benefit from insider knowledge. DLP solutions can help organizations classify and protect this information to ensure its confidentiality. 
 
 **Data visibility**
 
