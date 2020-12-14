@@ -17,7 +17,7 @@ This is very inefficient and leads to wasted resources - for example, employees 
 
 **Improve marketing productivity**
 
-Typically, marketing departments are responsible for digital assets. A cloud-enabled, managed DAM system allows marketing teams and others to quickly find files, understand their value, and also convert them into the necessary size or format, saving valuable time. Content can be delivered instantly to organizational users, without manual requests or cumbersome workflows.
+Typically, marketing departments are responsible for digital assets. A cloud-enabled, managed DAM system allows marketing teams and others to quickly find files, understand their value, and also convert them into the necessary size or format, saving valuable time. Content can be delivered instantly to organizational users, without manual requests or cumbersome workflows. Some platforms go beyond the basics and provide [marketing automation](https://technologyadvice.com/marketing-automation/) capabilities based on artificial intelligence (AI).
 
 **Analytics and insights**
 
