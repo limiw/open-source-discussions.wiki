@@ -3,7 +3,7 @@
 
 Source: [Pixabay](https://pixabay.com/vectors/youtube-website-page-layout-1684601/)
 
-Video APIs are increasingly used for mission critical operations at many types of organizations. Like other APIs, they are vulnerable to a wide range of security threats. In this article, I’ll explain [the basics of video APIs](https://cloudinary.com/video_api), and how to implement a DevSecOps-oriented [information security process](https://www.exabeam.com/information-security/information-security/) to secure them from development to deployment in production.
+Video APIs are increasingly used for mission critical operations at many types of organizations. Like other APIs, they are vulnerable to a wide range of security threats. In this article, I’ll explain the basics of video APIs, and how to implement a DevSecOps-oriented [information security process](https://www.exabeam.com/information-security/information-security/) to secure them from development to deployment in production.
 ## What Is a Video API?
 Video APIs provide access to reliable server infrastructure required for real-time video collaboration. It can meet a wide range of needs, from small streamers to large-scale televised events. With a Video API, you can implement a full video experience on a mobile application or website, without worrying about uploading, syncing, hosting and delivering video content. 
 ## Video API Use Cases
